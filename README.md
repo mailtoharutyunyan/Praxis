@@ -33,6 +33,7 @@ approval, and merging always stays with people.
 - [Development](#development)
 - [Architecture](#architecture)
 - [Roadmap](#roadmap)
+- [License](#license)
 
 ## How it works
 
@@ -264,3 +265,15 @@ See [Development](docs/development.md) for the placeholder pipeline and develope
 | **M10** ✅ | One-command install, setup wizard, runtime connectors, Slack, built-in accounts, API tokens |
 | **M11** ✅ | Claude Code engine, delivery insights, plan review option, hardening from live use |
 | **Next** | The planner asks clarifying questions before writing the spec |
+
+## License
+Praxis is source-available under the [Business Source License 1.1](LICENSE). It is not open source.
+
+- **Allowed:** reading, copying, changing and sharing the code, and using it for anything that is not production, such as
+  testing, evaluation and development.
+- **Not allowed:** production use of any kind, including inside your own company. That needs a commercial license from
+  the author.
+- **Later:** each version moves to the GNU GPL, version 3 or later, four years after its release or on 2030-12-23,
+  whichever comes first.
+
+This is a summary; the [LICENSE](LICENSE) file is what applies.
