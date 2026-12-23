@@ -71,7 +71,8 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-opentelemetry</artifactId>
 		</dependency>
-		<!-- Sandbox: same docker-java line and transport Testcontainers uses, so versions converge. -->
+		<!-- Sandbox: same docker-java line Testcontainers uses, so versions converge. The zerodep transport is not
+		     used because it bundles an httpclient5 with a critical CVE (CVE-2026-71290) that cannot be overridden. -->
 		<dependency>
 			<groupId>com.github.docker-java</groupId>
 			<artifactId>docker-java-core</artifactId>
@@ -79,7 +80,7 @@
 		</dependency>
 		<dependency>
 			<groupId>com.github.docker-java</groupId>
-			<artifactId>docker-java-transport-zerodep</artifactId>
+			<artifactId>docker-java-transport-httpclient5</artifactId>
 			<version>${docker-java.version}</version>
 		</dependency>
 		<dependency>
