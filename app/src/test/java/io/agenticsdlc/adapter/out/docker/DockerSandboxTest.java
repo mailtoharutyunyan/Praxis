@@ -7,7 +7,7 @@ import com.github.dockerjava.api.DockerClient;
 import com.github.dockerjava.api.command.InspectContainerResponse;
 import com.github.dockerjava.core.DefaultDockerClientConfig;
 import com.github.dockerjava.core.DockerClientImpl;
-import com.github.dockerjava.zerodep.ZerodepDockerHttpClient;
+import com.github.dockerjava.httpclient5.ApacheDockerHttpClient;
 import io.agenticsdlc.config.AgenticProperties;
 import io.agenticsdlc.config.WorkspacePaths;
 import io.agenticsdlc.core.workspace.CommandResult;
@@ -42,7 +42,7 @@ class DockerSandboxTest {
 	@BeforeAll
 	static void connect() {
 		DefaultDockerClientConfig config = DefaultDockerClientConfig.createDefaultConfigBuilder().build();
-		docker = DockerClientImpl.getInstance(config, new ZerodepDockerHttpClient.Builder()
+		docker = DockerClientImpl.getInstance(config, new ApacheDockerHttpClient.Builder()
 				.dockerHost(config.getDockerHost()).build());
 	}
 
