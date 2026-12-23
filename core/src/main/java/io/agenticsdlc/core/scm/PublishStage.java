@@ -151,7 +151,7 @@ public final class PublishStage implements StageHandler {
 	static String body(StageContext context, RunHistory history) {
 		Task task = context.task();
 		StringBuilder body = new StringBuilder();
-		body.append("Implemented by Agentic SDLC run `").append(context.run().id()).append("`")
+		body.append("Implemented by Praxis run `").append(context.run().id()).append("`")
 				.append(" (risk: ").append(context.run().risk()).append(").\n\n");
 		body.append("## Task\n").append(abbreviate(task.description(), 8_000)).append("\n\n");
 		history.latestArtifact(RunHistory.SPEC)

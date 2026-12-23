@@ -95,7 +95,7 @@ describe("Built-in sign-in and onboarding", () => {
     fireEvent.change(screen.getByLabelText(/Confirm password/), { target: { value: "correct horse battery" } });
     fireEvent.click(screen.getByRole("button", { name: "Create account" }));
 
-    expect(await screen.findByRole("heading", { name: "Set up Agentic SDLC" })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "Set up Praxis" })).toBeInTheDocument();
     expect(setupBodies).toHaveLength(1);
     const adminCall = fetch.mock.calls.find(([url]) => String(url) === "/api/v1/setup/admin") as unknown as [string, RequestInit];
     expect(JSON.parse(String(adminCall[1].body))).toMatchObject({ setupCode: "ABCD-EFGH-JKLM", username: "admin" });

@@ -163,7 +163,7 @@ public record AgenticProperties(@Valid @NotNull Worker worker, @Valid @NotNull L
 	public record Scm(@DefaultValue({ "github.com", "gitlab.com", "bitbucket.org", "dev.azure.com" }) List<String> allowedHosts,
 			@DefaultValue({}) java.util.Map<String, String> tokens, @DefaultValue({}) java.util.Map<String, String> mirrors,
 			@DefaultValue("1") @Min(0) int cloneDepth, @DefaultValue({}) java.util.Map<String, String> apiUrls,
-			@DefaultValue("Agentic SDLC") @NotBlank String authorName,
+			@DefaultValue("Praxis") @NotBlank String authorName,
 			@DefaultValue("agentic-sdlc@noreply.invalid") @NotBlank String authorEmail,
 			@DefaultValue("false") boolean draftPullRequests, @DefaultValue("30s") @NotNull Duration pullRequestPollInterval,
 			@Valid @NotNull @DefaultValue Feedback feedback) {

@@ -35,7 +35,7 @@ export function SignInPage({ firstRun, onSignedIn }: { firstRun: boolean; onSign
       <div>
         <h1>{firstRun ? "Create the admin account" : "Sign in"}</h1>
         <p>{firstRun ? "This account has every role: it sets up connectors, submits tasks and approves runs."
-          : "Agentic SDLC turns tasks into reviewed pull requests."}</p>
+          : "Praxis turns tasks into reviewed pull requests."}</p>
       </div>
       <form className="stack" onSubmit={(e) => { e.preventDefault(); void submit(e.currentTarget); }}>
         {firstRun && (

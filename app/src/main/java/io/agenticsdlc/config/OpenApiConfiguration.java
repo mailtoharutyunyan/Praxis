@@ -16,7 +16,7 @@ class OpenApiConfiguration {
 	@Bean
 	OpenAPI agenticOpenApi() {
 		return new OpenAPI()
-				.info(new Info().title("Agentic SDLC API").version("v1")
+				.info(new Info().title("Praxis API").version("v1")
 						.description("Turns tasks into reviewed pull requests. Authenticate with a bearer token: a "
 								+ "personal API token (asdlc_…, from the web UI) or a JWT from your identity provider. "
 								+ "Errors are RFC 9457 problem details.")

@@ -106,7 +106,7 @@ class TicketFlowTest {
 				Duration.ofSeconds(1)), Duration.ofHours(1), "https://agentic.example.com/runs/");
 
 		assertThat(updates.sweep().collectList().block()).containsExactly(1);
-		assertThat(comments).containsExactly("SHOP-3 | Agentic SDLC run " + runId
+		assertThat(comments).containsExactly("SHOP-3 | Praxis run " + runId
 				+ " started work on this issue. | https://agentic.example.com/runs/" + runId);
 
 		Run run = store.run(runId);

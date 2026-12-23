@@ -79,7 +79,7 @@ class RunTools {
 	}
 
 	@McpTool(name = "submit_task", description = """
-			Hand a code change to the Agentic SDLC pipeline. It triages the risk, writes a specification, implements \
+			Hand a code change to the Praxis pipeline. It triages the risk, writes a specification, implements \
 			and tests it in a sandbox, reviews it, and opens a pull request after humans approve. Returns the new run; \
 			follow it with get_run. Tasks from AI clients always stop for a human to approve the specification.""",
 			annotations = @McpTool.McpAnnotations(title = "Submit a task", readOnlyHint = false, destructiveHint = false,

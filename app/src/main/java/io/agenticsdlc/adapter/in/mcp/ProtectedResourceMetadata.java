@@ -43,7 +43,7 @@ public class ProtectedResourceMetadata {
 		}
 		metadata.put("authorization_servers", servers);
 		metadata.put("bearer_methods_supported", List.of("header"));
-		metadata.put("resource_name", "Agentic SDLC");
+		metadata.put("resource_name", "Praxis");
 		return metadata;
 	}
 

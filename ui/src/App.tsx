@@ -102,7 +102,7 @@ export function App() {
   return (
     <div className="app">
       <aside className="sidebar">
-        <a className="brand" href="#/"><Logo /><span>Agentic SDLC<small>Agentic delivery</small></span></a>
+        <a className="brand" href="#/"><Logo /><span>Praxis<small>Agentic delivery</small></span></a>
         {nav.length > 0 && <div className="nav-label">Workspace</div>}
         <nav aria-label="Main">
           {nav.map((item) => (
@@ -129,7 +129,7 @@ export function App() {
         </div>
       </aside>
       <header className="topbar-mobile">
-        <a className="brand" href="#/" style={{ padding: 0 }}><Logo />Agentic SDLC</a>
+        <a className="brand" href="#/" style={{ padding: 0 }}><Logo />Praxis</a>
         <nav aria-label="Main (compact)">
           {nav.map((item) => (
             <a key={item.key} className={`nav-item ${section === item.key ? "active" : ""}`} href={item.href} title={item.label}>
