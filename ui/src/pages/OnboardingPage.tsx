@@ -42,7 +42,7 @@ export function OnboardingPage({ api, status, onChanged }: { api: Api; status: S
     <div>
       <div className="page-head">
         <div>
-          <h1>Set up Agentic SDLC</h1>
+          <h1>Set up Praxis</h1>
           <p>Connect a code host and a model to start. Jira, Slack and pull request feedback are optional; skip them now and add them later in Settings.</p>
         </div>
       </div>

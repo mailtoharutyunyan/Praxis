@@ -15,7 +15,7 @@
 	<version>0.1.0-SNAPSHOT</version>
 	<packaging>pom</packaging>
 	<name>agentic-sdlc-parent</name>
-	<description>Agentic SDLC: turns tasks from prompts, Jira and other sources into reviewed pull requests.</description>
+	<description>Praxis: turns tasks from prompts, Jira and other sources into reviewed pull requests.</description>
 
 	<modules>
 		<module>core</module>
@@ -173,7 +173,7 @@
 							<rules>
 								<requireJavaVersion>
 									<version>[25,)</version>
-									<message>Agentic SDLC needs JDK 25+. Run: export JAVA_HOME=$(/usr/libexec/java_home -v 25)</message>
+									<message>Praxis needs JDK 25+. Run: export JAVA_HOME=$(/usr/libexec/java_home -v 25)</message>
 								</requireJavaVersion>
 								<requireMavenVersion>
 									<version>[3.9,)</version>

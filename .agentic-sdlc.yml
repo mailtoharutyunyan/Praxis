@@ -1,4 +1,4 @@
-# How the Agentic SDLC sandbox builds and tests this repository (ADR-0006).
+# How the Praxis sandbox builds and tests this repository (ADR-0006).
 # The app module's integration tests need Docker (Testcontainers), which sandboxes deliberately do not have, so the
 # sandbox runs the core tests, the app's architecture rules (ArchUnit needs no Docker) and compiles the app; CI runs
 # the full `./mvnw verify`.

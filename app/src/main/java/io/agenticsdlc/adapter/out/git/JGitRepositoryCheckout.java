@@ -85,7 +85,7 @@ public class JGitRepositoryCheckout implements RepositoryCheckout, ChangePublish
 
 	public JGitRepositoryCheckout(WorkspacePaths paths, Map<String, String> tokensByHost, Map<String, String> mirrors,
 			int cloneDepth) {
-		this(paths, tokensByHost, mirrors, cloneDepth, "Agentic SDLC", "agentic-sdlc@noreply.invalid");
+		this(paths, tokensByHost, mirrors, cloneDepth, "Praxis", "agentic-sdlc@noreply.invalid");
 	}
 
 	public JGitRepositoryCheckout(WorkspacePaths paths, Map<String, String> tokensByHost, Map<String, String> mirrors,

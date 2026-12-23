@@ -166,7 +166,7 @@ class JGitRepositoryCheckoutTest {
 			// a bare copy the run can push to, standing in for the provider
 		}
 		JGitRepositoryCheckout pushing = new JGitRepositoryCheckout(paths, Map.of(), Map.of(URL, bare.toUri().toString()),
-				1, "Agentic SDLC", "bot@example.com");
+				1, "Praxis", "bot@example.com");
 		pushing.checkout(view).block();
 		pushing.verifyPushAccess(view).block();
 		try (Repository remote = new FileRepositoryBuilder().setGitDir(bare.toFile()).build()) {
@@ -197,7 +197,7 @@ class JGitRepositoryCheckoutTest {
 			// a bare copy the run can push to, standing in for the provider
 		}
 		JGitRepositoryCheckout pushing = new JGitRepositoryCheckout(paths, Map.of(), Map.of(URL, bare.toUri().toString()),
-				1, "Agentic SDLC", "bot@example.com");
+				1, "Praxis", "bot@example.com");
 		pushing.checkout(view).block();
 		Files.writeString(paths.repo(view.run().id()).resolve("hello.txt"), "hello agent\n");
 

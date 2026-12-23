@@ -77,7 +77,7 @@ public final class TicketUpdates {
 
 	/** The comment for an event, if it is worth telling the ticket about. */
 	static Optional<String> message(RunView view, RunEvent event, java.util.List<RunEvent> context) {
-		String run = "Agentic SDLC run " + view.run().id();
+		String run = "Praxis run " + view.run().id();
 		return switch (event.type()) {
 			case RUN_CREATED -> Optional.of(run + " started work on this issue.");
 			case GATE_OPENED -> Optional.of(run + " is waiting for approval at the " + event.payload().get("gate")

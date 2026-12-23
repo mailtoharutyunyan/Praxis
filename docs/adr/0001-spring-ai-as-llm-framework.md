@@ -3,7 +3,7 @@
 - Date: 2026-10-08
 
 ## Context
-Agentic SDLC calls LLMs in several roles (triage, planner, coder, reviewer). It must support Anthropic Claude (the primary model), OpenAI, cloud-hosted models (Bedrock, Azure OpenAI, Vertex/Google GenAI) and local Ollama, each selectable per role. It talks to Jira and code hosts, partly through MCP servers that use the Streamable HTTP transport. The service runs on Java 25, Spring Boot 4.1.1 and WebFlux, with long multi-step tool loops where prompt caching drives cost.
+Praxis calls LLMs in several roles (triage, planner, coder, reviewer). It must support Anthropic Claude (the primary model), OpenAI, cloud-hosted models (Bedrock, Azure OpenAI, Vertex/Google GenAI) and local Ollama, each selectable per role. It talks to Jira and code hosts, partly through MCP servers that use the Streamable HTTP transport. The service runs on Java 25, Spring Boot 4.1.1 and WebFlux, with long multi-step tool loops where prompt caching drives cost.
 
 Versions verified on Maven Central, 2026-10-08:
 - Spring AI 2.0.1 GA (2026-08-21), built for Boot 4.0/4.1.
