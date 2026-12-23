@@ -4,7 +4,7 @@ import com.github.dockerjava.api.DockerClient;
 import com.github.dockerjava.core.DefaultDockerClientConfig;
 import com.github.dockerjava.core.DockerClientConfig;
 import com.github.dockerjava.core.DockerClientImpl;
-import com.github.dockerjava.zerodep.ZerodepDockerHttpClient;
+import com.github.dockerjava.httpclient5.ApacheDockerHttpClient;
 import io.agenticsdlc.adapter.out.docker.DockerSandbox;
 import io.agenticsdlc.adapter.out.docker.DockerSecurityScanner;
 import io.agenticsdlc.adapter.out.docker.SandboxJanitor;
@@ -43,7 +43,7 @@ class WorkspaceConfiguration {
 			builder.withDockerHost(properties.sandbox().dockerHost());
 		}
 		DockerClientConfig config = builder.build();
-		ZerodepDockerHttpClient http = new ZerodepDockerHttpClient.Builder()
+		ApacheDockerHttpClient http = new ApacheDockerHttpClient.Builder()
 				.dockerHost(config.getDockerHost())
 				.sslConfig(config.getSSLConfig())
 				.maxConnections(64)
